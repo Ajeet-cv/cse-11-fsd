@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resitration form of student</title>
+  </head>
+  <body>
+    <center><h1>Resistration Form for Admission</h1></center>
+    <center>
+      <img
+        src="https://images.crunchbase.com/image/upload/c_pad,f_auto,q_auto:eco,dpr_1/dmzf8yle9vzdqyo2emwt"
+        width="300px"
+        height="300px"
+        alt=" not available"
+      />
+    </center>
+    <form action="/action.php">
+      Roll no.
+      <input type="tell" placeholder="Enter your roll no" /><br /><br />
+      <label for="Name">Name : </label>
+      <input
+        type="text"
+        id="Name"
+        placeholder="first name"
+        style="margin-right: 20px"
+      />
+      <input type="text" id="Name" placeholder="last name" /> <br /><br />
+      Father's name :
+      <input type="text" placeholder="Enter Father's name " /><br /><br />
+      <label for="DOB"> Date of birth :</label>
+      <input type="tell" id="DOB" placeholder="Day" style="margin-right: 5px" />
+      <input
+        type="tell"
+        id="DOB"
+        placeholder="month"
+        style="margin-right: 5px"
+      />
+      <input
+        type="tell"
+        id="DOB"
+        placeholder="year"
+        style="margin-right: 5px"
+      /><br /><br />
+      Mobile no.
+      <input type="tell" placeholder="enter mobile no." /><br /><br />
+      Email id <input type="email" placeholder="email" /><br /><br />
+      password
+      <input type="password" placeholder="enter your password" /><br /><br />
+      Gender : <label for="Male">male</label>
+      <input type="radio" id="Male" name="gender" value="Male" />
+      <label for="Female">Female</label>
+      <input type="radio" id="Female" name="gender" value="Female" />
+      <label for="Others">Others</label>
+      <input
+        type="radio"
+        id="Others"
+        name="gender"
+        value="Others"
+      /><br /><br />
+      Department : <label for="CSE">CSE</label>
+      <input type="checkbox" id="CSE" name="Department" value="CSE" />
+      <label for="IT">IT</label>
+      <input type="checkbox" id="IT" name="Department" value="IT" />
+      <label for="ECE">ECE</label>
+      <input type="checkbox" id="ECE" name="Department" value="ECE" />
+      <label for="civil">Civil</label>
+      <input type="checkbox" id="Civil" name="Department" value="Civil" />
+      <label for="Others">Others</label>
+      <input
+        type="checkbox"
+        id="Others"
+        name="Department"
+        value="Others"
+      /><br /><br />
+      <label for="Course">Course :</label>
+      <select name="Course" id="Course">
+        <option value="">choose your current course</option>
+        <option value="B.TECH">B.TECH</option>
+        <option value="BA">BA</option>
+        <option value="Diploma">Diploma</option>
+        <option value="Agriculture">Agriculture</option></select
+      ><br /><br />
+      Student Photo: <input type="file" /><br /><br />
+      City: <input type="text" /><br /><br />
+      <label for="Adderess">Adderess</label>
+      <textarea name="adderess" id=" Adderess" row="8" cols="60">
+            write your adderess;
+         </textarea
+      ><br /><br />
+    </form>
+    <center>
+      <input
+        style="color: rgb(240, 99, 43)"
+        type="submit"
+        placeholder="submit"
+      />
+    </center>
+  </body>
+</html>

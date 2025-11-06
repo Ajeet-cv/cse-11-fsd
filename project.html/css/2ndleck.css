@@ -1,0 +1,72 @@
+ 
+ #one{
+          color :red;
+       }
+       #two{
+          color :rgb(0, 255, 179);
+       }
+       #three{
+          color :rgb(102, 0, 255);
+       }
+       #four{
+          color :rgb(136, 255, 0);
+       }
+       .g1
+       {
+        color : rgb(95, 102, 49);
+       }
+       #s1{
+        background-color: aqua;
+       }
+        div{
+        background-color: rgb(4, 106, 106);
+       }
+       .h1,h2,.h3{
+          color :rgb(3, 134, 95);
+       }
+       #s3{
+        color :#f67004;
+       }
+       #s4{
+        color :#383BE5;
+       }
+       #s5{
+        color :#2FEE6C;
+       }
+       #a{
+        color :#2FEE6C;
+       }
+       .msg{
+        color :blue;
+       }
+       #alert{
+        color:red;
+       }
+       .bordered-image {
+      
+        width: 200px;
+        height: auto;
+       background-color: lightblue;
+         
+         
+       }
+       input[type="text"]{
+         background-color: #f67004;
+       }
+      g1{
+         background-color: #383BE5;
+       }
+       p{
+         text-align: justify;
+         text-decoration: underline;
+         font-weight:bold;
+         font-family: 'Courier New', Courier, monospace;
+         text-transform: uppercase;
+         text-indent:50px ;
+       }
+       a{
+         text-decoration: none;
+       }
+   
+      
+       

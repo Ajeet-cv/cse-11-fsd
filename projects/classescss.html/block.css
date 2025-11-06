@@ -1,0 +1,27 @@
+
+.Red{
+    height: 100px;
+    width: 100px;
+    border-radius: 40%;
+    border: blanchedalmond;
+    background-color: red;
+    margin: 50px 50px;
+}
+.Green{
+    height: 100px;
+    width: 100px;
+    border-radius: 40%;
+    border:black;
+    background-color:green;
+    margin: 50px 50px;
+}
+
+.Yellow{
+    height: 100px;
+    width: 100px;
+    border-radius: 40%;
+    border: blanchedalmond;
+    background-color:yellow;
+    margin: 50px 50px;
+
+}

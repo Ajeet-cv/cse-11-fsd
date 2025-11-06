@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+}
+nav{
+    height:4rem;
+    background-color:black;
+    color:white;
+    display:flex;
+    align-items:center;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.nav-option{
+    display:flex;
+    list-style:none;
+}
+
+ul li{
+    margin:20px;
+}
+
+ul li a{
+    text-decoration: none;
+    color:aqua;
+}
+
+ ul li a:hover{
+    color:red;
+ }
+ 
+ body{
+    background:cover
+     /*background-repeat:no-repeat;*/
+     background-image:no-repeat linear-gradient(yellow,green);
+    /*background-image: url("https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630") ;*/
+ }
+ 
+ 
