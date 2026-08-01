@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajeet Chaurasiya | Portfolio</title>
+  <style>
+    /* ================= RESET ================= */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    :root{
+      --bg:#0f172a;
+      --card:#1e293b;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --accent:#38bdf8;
+      --accent-dark:#0ea5e9;
+    }
+
+    body{
+      background:linear-gradient(135deg,#020617,#0f172a);
+      color:var(--text);
+      line-height:1.6;
+    }
+
+    a{text-decoration:none;color:inherit}
+
+    /* ================= NAVBAR ================= */
+    header{
+      position:sticky;
+      top:0;
+      background:rgba(15,23,42,0.85);
+      backdrop-filter:blur(10px);
+      z-index:10;
+    }
+
+    nav{
+      max-width:1100px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 20px;
+    }
+
+    nav h1{
+      font-size:1.4rem;
+      color:var(--accent);
+      letter-spacing:1px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:25px;
+    }
+
+    nav ul li a{
+      color:var(--muted);
+      font-weight:500;
+      position:relative;
+    }
+
+    nav ul li a::after{
+      content:"";
+      position:absolute;
+      left:0;bottom:-5px;
+      width:0;height:2px;
+      background:var(--accent);
+      transition:0.3s;
+    }
+
+    nav ul li a:hover::after{width:100%}
+    nav ul li a:hover{color:var(--text)}
+
+    /* ================= HERO ================= */
+    .hero{
+      max-width:1100px;
+      margin:auto;
+      padding:120px 20px 100px;
+      display:grid;
+      grid-template-columns:1.2fr 0.8fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .hero h2{
+      font-size:3rem;
+      line-height:1.2;
+    }
+
+    .hero h2 span{color:var(--accent)}
+
+    .hero p{
+      margin:20px 0;
+      color:var(--muted);
+      font-size:1.05rem;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 22px;
+      background:var(--accent);
+      color:#020617;
+      border-radius:8px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{background:var(--accent-dark)}
+
+    .hero-card{
+      background:var(--card);
+      padding:30px;
+      border-radius:18px;
+      box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    .hero-card h3{margin-bottom:10px}
+    .hero-card p{color:var(--muted)}
+
+    /* ================= SECTIONS ================= */
+    section{
+      max-width:1100px;
+      margin:auto;
+      padding:80px 20px;
+    }
+
+    section h2{
+      font-size:2rem;
+      margin-bottom:40px;
+      position:relative;
+      display:inline-block;
+    }
+
+    section h2::after{
+      content:"";
+      position:absolute;
+      left:0;bottom:-8px;
+      width:60%;height:3px;
+      background:var(--accent);
+    }
+
+    /* ================= SKILLS ================= */
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:25px;
+    }
+
+    .skill-card{
+      background:var(--card);
+      padding:25px;
+      border-radius:14px;
+      transition:0.3s;
+    }
+
+    .skill-card:hover{transform:translateY(-8px)}
+
+    .skill-card h3{margin-bottom:10px}
+    .skill-card p{color:var(--muted)}
+
+    /* ================= PROJECTS ================= */
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .project{
+      background:var(--card);
+      padding:25px;
+      border-radius:16px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+
+    .project h3{margin-bottom:10px}
+    .project p{color:var(--muted);margin-bottom:15px}
+
+    /* ================= CONTACT ================= */
+    .contact{
+      background:linear-gradient(135deg,#020617,#1e293b);
+      border-radius:20px;
+      padding:50px;
+      text-align:center;
+    }
+
+    .contact p{color:var(--muted);margin:10px 0}
+
+    /* ================= FOOTER ================= */
+    footer{
+      text-align:center;
+      padding:30px;
+      color:var(--muted);
+      border-top:1px solid #1e293b;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .hero h2{font-size:2.4rem}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>AJEET CHAURASIYA</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Hi, I'm <span>Ajeet Chaurasiya</span><br>Software Engineer Aspirant</h2>
+    <p>
+      B.Tech CSE 2nd student focused on Data Structures, Algorithms,
+      and building scalable, clean web interfaces.
+    </p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+  <div class="hero-card">
+    <h3>Career Focus</h3>
+    <p>
+      • Strong C++ & DSA foundation<br>
+      • Problem-solving mindset<br>
+      • Web fundamentals (HTML & CSS)<br>
+      • Continuous learning & consistency
+    </p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="max-width:800px;color:var(--muted)">
+    I am a Computer Science undergraduate with a deep interest in
+    problem solving and system-level thinking. My preparation strategy
+    is aligned with FAANG expectations — strong fundamentals, clarity
+    of thought, and clean execution.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-card"><h3>C++</h3><p>STL, memory concepts, problem solving</p></div>
+    <div class="skill-card"><h3>DSA</h3><p>Arrays, Strings, Recursion, Sliding Window</p></div>
+    <div class="skill-card"><h3>HTML5</h3><p>Semantic, accessible markup</p></div>
+    <div class="skill-card"><h3>CSS3</h3><p>Flexbox, Grid, animations, responsive UI</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>Echostream Media Player</h3>
+      <p>A clean and minimal media player project focusing on UI clarity and usability.</p>
+      <a class="btn" href="#">View</a>
+    </div>
+    <div class="project">
+      <h3>DSA Practice Repository</h3>
+      <p>150+ algorithmic problems solved with 36% accuracy just only 50 days using C++ with optimized approaches.</p>
+      <a class="btn" href="#">View</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: ajeet@example.com</p>
+    <p>GitHub: github.com/ajeet</p>
+    <p>LinkedIn: linkedin.com/in/ajeet</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Ajeet Chaurasiya | Built with HTML & CSS only
+</footer>
+
+</body>
+</html>

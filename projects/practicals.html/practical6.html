@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page with Validation</title>
+
+    <script>
+        function validateForm() {
+            // Get values
+            var name = document.getElementById("name").value.trim();
+            var password = document.getElementById("password").value.trim();
+
+            // 1. NAME VALIDATION
+            // Condition: only alphabets + length >= 6
+            var namePattern = /^[A-Za-z]+$/;   // only letters
+
+            if (name === "") {
+                alert("Name field cannot be empty.");
+                document.getElementById("name").focus();
+                return false;
+            }
+
+            if (!namePattern.test(name)) {
+                alert("Name must contain only alphabets (A–Z or a–z).");
+                document.getElementById("name").focus();
+                return false;
+            }
+
+            if (name.length < 6) {
+                alert("Name must be at least 6 characters long.");
+                document.getElementById("name").focus();
+                return false;
+            }
+
+            // 2. PASSWORD VALIDATION
+            // Condition: length >= 6
+            if (password === "") {
+                alert("Password field cannot be empty.");
+                document.getElementById("password").focus();
+                return false;
+            }
+
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long.");
+                document.getElementById("password").focus();
+                return false;
+            }
+
+            // If everything is OK
+            alert("Form submitted successfully!");
+            return true; // allow form submit
+        }
+    </script>
+
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <!-- onsubmit calls validateForm() -->
+    <form onsubmit="return validateForm()">
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <!-- Other fields from Q5 (optional for Q6) -->
+        E-mail ID: <input type="text" id="email" name="email"><br><br>
+
+        Phone Number: <input type="text" id="phone" name="phone"><br><br>
+
+        Sex:
+        <input type="radio" name="sex" value="Male"> Male
+        <input type="radio" name="sex" value="Female"> Female
+        <br><br>
+
+        Date of Birth:
+        <select name="day">
+            <option value="">Day</option>
+            <option>1</option><option>2</option><option>3</option>
+        </select>
+        <select name="month">
+            <option value="">Month</option>
+            <option>Jan</option><option>Feb</option><option>Mar</option>
+        </select>
+        <select name="year">
+            <option value="">Year</option>
+            <option>2000</option><option>2001</option><option>2002</option>
+        </select>
+        <br><br>
+
+        Languages known:
+        <input type="checkbox" value="English">English
+        <input type="checkbox" value="Hindi">Hindi
+        <input type="checkbox" value="Telugu">Telugu
+        <input type="checkbox" value="Tamil">Tamil
+        <br><br>
+
+        Address:<br>
+        <textarea rows="4" cols="40"></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
